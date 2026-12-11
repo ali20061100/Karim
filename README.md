@@ -113,8 +113,8 @@ or browse/edit them straight from the dashboard's **Commands** page.
 ## 🚀 Installation
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone <https://github.com/toshiroeditz/Raven-Goatbot-V2-Updated-.git>
+cd <goat>
 npm install
 ```
 
