@@ -21,15 +21,15 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61553004827618",
-    "61553004827618"
+    "100087719351392",
+    ""
   ],
   "premiumUsers": [
-    "61590594545013"
+    "100087719351392"
   ],
   "devUsers": [
-    "61553004827618",
-    "61553004827618"
+    "100087719351392",
+    "100087719351392"
   ],
   "notes_premiumUsers": "List of user IDs with premium access (role 3)",
   "notes_devUsers": "List of developer IDs with full access (role 4)",
